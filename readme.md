@@ -1,5 +1,6 @@
 # Codeforces Round 1045-E Visualizer
 This project visualize the working process of Codeforces Round 1045 [Problem E (Power Boxes)](https://codeforces.com/contest/2134/problem/E)
+![Example](docs/example.png)
 
 ## Controls
 
