@@ -2,6 +2,10 @@
 This project visualize the working process of Codeforces Round 1045 [Problem E (Power Boxes)](https://codeforces.com/contest/2134/problem/E)
 ![Example](docs/example.png)
 
+The first row represent jumps required.<br>
+The second row represent current condition.<br>
+The third row represent original/answer condition.
+
 ## Controls
 
 - On web version, give enough inputs, then disable input mode
